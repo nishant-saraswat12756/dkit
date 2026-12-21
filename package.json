@@ -1,0 +1,46 @@
+{
+  "name": "dkit",
+  "version": "1.0.0",
+  "description": "The developer's kitchen — a zero-dependency CLI for README, env, health, and doctor checks.",
+  "type": "module",
+  "bin": {
+    "dkit": "bin/dkit.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node --check bin/dkit.js && node --check src/cli.js"
+  },
+  "keywords": [
+    "cli",
+    "nodejs",
+    "devtools",
+    "documentation",
+    "npm",
+    "readme",
+    "dotenv",
+    "project-health"
+  ],
+  "author": "nishant_saraswat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jssbbsdbsb-sketch/dkit.git"
+  },
+  "homepage": "https://github.com/jssbbsdbsb-sketch/dkit#readme",
+  "bugs": {
+    "url": "https://github.com/jssbbsdbsb-sketch/dkit/issues"
+  }
+}
