@@ -1,5 +1,8 @@
 {
-  "name": "dkit",
+  "name": "@nishant_saraswat/dkit",
+  "publishConfig": {
+    "access": "public"
+  },
   "version": "1.0.0",
   "description": "The developer's kitchen — a zero-dependency CLI for README, env, health, and doctor checks.",
   "type": "module",
