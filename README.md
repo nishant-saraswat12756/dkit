@@ -8,14 +8,14 @@ environment variables, project health, and "why doesn't my setup work" checks.
 ## Quick start
 
 ```bash
-npx dkit --help
+npx @nishant_saraswat/dkit --help
 ```
 
 Or install globally:
 
 ```bash
-npm install -g dkit
-dkit health
+npm install -g @nishant_saraswat/dkit
+npx @nishant_saraswat/dkit health
 ```
 
 ## Commands
@@ -49,7 +49,7 @@ Check project health: `package.json` basics, lockfile presence, files larger
 than 5 MB, and likely leaked secrets (`sk-…`, `AKIA…`, `ghp_…`).
 
 ```bash
-$ dkit health
+$ npx @nishant_saraswat/dkit health
 dkit health
 -----------
 ! Possible secret leak in src/config.js
